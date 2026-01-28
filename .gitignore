@@ -1,0 +1,18 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Excel temp files
+~$*.xlsx
+
+# Power BI
+*.pbix
+
+# OS
+.DS_Store
+Thumbs.db
+.env
