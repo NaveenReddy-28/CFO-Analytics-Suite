@@ -1,3 +1,5 @@
 # CFO Analytics Suite
 
-Budget vs Actual • Cash Flow Forecast • Cost Optimization
+Budget vs Actual ï¿½ Cash Flow Forecast ï¿½ Cost Optimization
+pip install -r requirements.txt
+python -m src.run_pipeline
